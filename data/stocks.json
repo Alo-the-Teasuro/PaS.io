@@ -1,6 +1,6 @@
 {
   "source": "Finnhub",
-  "updated_at": "2026-12-02T08:57:24+00:00",
+  "updated_at": "2026-12-03T13:18:42+00:00",
   "tiers": [
     {
       "id": "apps",
@@ -10,20 +10,20 @@
         {
           "sym": "MSFT",
           "name": "Microsoft",
-          "price": 475.46,
-          "dp": -2.41
+          "price": 476.54,
+          "dp": 0.23
         },
         {
           "sym": "GOOGL",
           "name": "Alphabet",
-          "price": 299.98,
-          "dp": 1.63
+          "price": 291.63,
+          "dp": -2.78
         },
         {
           "sym": "META",
           "name": "Meta",
-          "price": 647.97,
-          "dp": 2.29
+          "price": 646.3,
+          "dp": -0.26
         }
       ]
     },
@@ -35,26 +35,26 @@
         {
           "sym": "NVDA",
           "name": "Nvidia",
-          "price": 156.67,
-          "dp": 2.7
+          "price": 151.72,
+          "dp": -3.16
         },
         {
           "sym": "AMD",
           "name": "AMD",
-          "price": 463.7,
-          "dp": 8.4
+          "price": 457.75,
+          "dp": -1.28
         },
         {
           "sym": "AVGO",
           "name": "Broadcom",
-          "price": 341.86,
-          "dp": 5.41
+          "price": 340.36,
+          "dp": -0.44
         },
         {
           "sym": "TSM",
           "name": "TSMC",
-          "price": 378.32,
-          "dp": 3.54
+          "price": 370.61,
+          "dp": -2.04
         }
       ]
     },
@@ -66,8 +66,8 @@
         {
           "sym": "MU",
           "name": "Micron",
-          "price": 731.58,
-          "dp": 5.96
+          "price": 719.51,
+          "dp": -1.65
         }
       ]
     },
@@ -79,20 +79,20 @@
         {
           "sym": "ASML",
           "name": "ASML",
-          "price": 1332.5,
-          "dp": 1.24
+          "price": 1311.45,
+          "dp": -1.58
         },
         {
           "sym": "AMAT",
           "name": "Applied Materials",
-          "price": 345.56,
-          "dp": 4.2
+          "price": 331.23,
+          "dp": -4.15
         },
         {
           "sym": "LRCX",
           "name": "Lam Research",
-          "price": 207.14,
-          "dp": 4.57
+          "price": 199.11,
+          "dp": -3.88
         }
       ]
     },
@@ -104,26 +104,26 @@
         {
           "sym": "VRT",
           "name": "Vertiv",
-          "price": 202.65,
-          "dp": 7.94
+          "price": 202.97,
+          "dp": 0.16
         },
         {
           "sym": "ETN",
           "name": "Eaton",
-          "price": 351.36,
-          "dp": 6.32
+          "price": 352.11,
+          "dp": 0.21
         },
         {
           "sym": "GEV",
           "name": "GE Vernova",
-          "price": 802.72,
-          "dp": 3.41
+          "price": 819.28,
+          "dp": 2.06
         },
         {
           "sym": "TT",
           "name": "Trane",
-          "price": 416.64,
-          "dp": 0.91
+          "price": 428.31,
+          "dp": 2.8
         }
       ]
     },
@@ -135,20 +135,20 @@
         {
           "sym": "CEG",
           "name": "Constellation",
-          "price": 253.43,
-          "dp": 5.73
+          "price": 261.14,
+          "dp": 3.04
         },
         {
           "sym": "VST",
           "name": "Vistra",
-          "price": 131.01,
-          "dp": 3.26
+          "price": 134.14,
+          "dp": 2.39
         },
         {
           "sym": "PWR",
           "name": "Quanta Services",
-          "price": 652.43,
-          "dp": 9.42
+          "price": 679.75,
+          "dp": 4.19
         }
       ]
     },
@@ -160,26 +160,26 @@
         {
           "sym": "FCX",
           "name": "Freeport-McMoRan",
-          "price": 52.42,
-          "dp": 3.37
+          "price": 53.09,
+          "dp": 1.28
         },
         {
           "sym": "SCCO",
           "name": "Southern Copper",
-          "price": 148.78,
-          "dp": 2.08
+          "price": 150.63,
+          "dp": 1.24
         },
         {
           "sym": "AA",
           "name": "Alcoa",
-          "price": 37.58,
-          "dp": 3.04
+          "price": 37.0,
+          "dp": -1.54
         },
         {
           "sym": "STRL",
           "name": "Sterling Infra",
-          "price": 312.41,
-          "dp": 10.83
+          "price": 327.63,
+          "dp": 4.87
         }
       ]
     }
@@ -189,26 +189,26 @@
     {
       "sym": "SMH",
       "name": "VanEck Semiconductor",
-      "price": 467.13,
-      "dp": 3.99
+      "price": 455.42,
+      "dp": -2.51
     },
     {
       "sym": "SRVR",
       "name": "Data Ctr & Digital Infra",
-      "price": 26.84,
-      "dp": 1.05
+      "price": 27.02,
+      "dp": 0.67
     },
     {
       "sym": "GRID",
       "name": "Smart Grid Infrastructure",
-      "price": 161.2,
-      "dp": 3.1
+      "price": 161.77,
+      "dp": 0.35
     },
     {
       "sym": "PAVE",
       "name": "US Infrastructure",
-      "price": 53.81,
-      "dp": 2.46
+      "price": 53.85,
+      "dp": 0.07
     }
   ]
 }

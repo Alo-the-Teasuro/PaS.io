@@ -1,6 +1,6 @@
 {
   "source": "FRED (IMF global prices)",
-  "updated_at": "2026-12-03T13:18:12+00:00",
+  "updated_at": "2026-12-04T19:41:42+00:00",
   "copper": {
     "units": "USD/lb",
     "series": [
